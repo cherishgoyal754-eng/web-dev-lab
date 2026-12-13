@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P8: Sticky Navbar &amp; Card Overlay | Cherish Goyal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../P6-portfolio-structure/index.html" class="brand-text">Cherish<span>.dev</span></a>
+      <span class="pill-badge" style="position: static;">Practical P8</span>
+    </div>
+  </header>
+
+  <main class="container" style="padding: var(--space-2xl) 0;">
+    <h1>CSS Positioning: Sticky Header &amp; Card Overlays</h1>
+    <p style="margin-top: var(--space-xs);">Hover over any card below to inspect the absolute overlay and corner badge.</p>
+
+    <div class="projects-layout-grid">
+      <article class="portfolio-card">
+        <div class="card-media">
+          <span class="pill-badge">P8 • Positioning</span>
+          Sticky Header
+          <div class="card-hover-box">
+            <h4 style="color: white;">position: sticky</h4>
+            <p style="color: var(--text-muted); font-size: var(--font-sm);">Anchored to top: 0 with z-index: 100</p>
+          </div>
+        </div>
+        <div class="card-content-area">
+          <h3>Sticky Navigation Bar</h3>
+          <p style="margin-top: var(--space-xs); font-size: var(--font-sm);">Remains pinned at the top of the viewport while scrolling.</p>
+        </div>
+      </article>
+
+      <article class="portfolio-card">
+        <div class="card-media">
+          <span class="pill-badge">Absolute</span>
+          Hover Overlay
+          <div class="card-hover-box">
+            <h4 style="color: white;">inset: 0 Overlay</h4>
+            <p style="color: var(--text-muted); font-size: var(--font-sm);">Opacity transition on :hover</p>
+          </div>
+        </div>
+        <div class="card-content-area">
+          <h3>Card Hover Reveal</h3>
+          <p style="margin-top: var(--space-xs); font-size: var(--font-sm);">Positioned relative to .card-media using inset: 0.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bar">
+        <p>&copy; 2026 Cherish Goyal • Bosscoder School of Technology</p>
+        <a href="#">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
