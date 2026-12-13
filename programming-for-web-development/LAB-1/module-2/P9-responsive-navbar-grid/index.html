@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P9: Responsive Navbar &amp; Flex Cards | Cherish Goyal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../P6-portfolio-structure/index.html" class="brand-text">Cherish<span>.dev</span></a>
+      <nav>
+        <ul class="nav-links-wrap">
+          <li><a href="#hero">Hero</a></li>
+          <li><a href="#cards">Cards</a></li>
+          <li><a href="../P5-semantic-bio-page/index.html">Bio</a></li>
+        </ul>
+      </nav>
+      <a href="#cards" class="btn">Explore</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-block" id="hero">
+      <div class="hero-text">
+        <span style="color: var(--accent); font-weight: 600; font-size: var(--font-sm);">Practical P9 • Responsive Flexbox</span>
+        <h1 style="margin: var(--space-xs) 0 var(--space-sm);">Responsive Navbar &amp; Hero</h1>
+        <p style="font-size: var(--font-lg); margin-bottom: var(--space-lg);">Resize the viewport below 768px to see the Flexbox navbar and hero stack vertically.</p>
+      </div>
+      <div class="hero-card-side">
+        <h3>Cherish Goyal</h3>
+        <p style="font-size: var(--font-sm); margin-top: 4px;">B.Tech CSE • Semester 1</p>
+      </div>
+    </section>
+
+    <section id="cards" style="padding: var(--space-xl) 0;">
+      <div class="projects-layout-grid">
+        <article class="portfolio-card">
+          <div class="card-content-area">
+            <h3>Flexbox Navigation</h3>
+            <p style="margin-top: var(--space-xs); font-size: var(--font-sm);">Uses flex-direction: column on mobile screens.</p>
+          </div>
+        </article>
+        <article class="portfolio-card">
+          <div class="card-content-area">
+            <h3>Flexbox Hero</h3>
+            <p style="margin-top: var(--space-xs); font-size: var(--font-sm);">Combines flexible copy with a fixed 310px side card on desktop.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bar">
+        <p>&copy; 2026 Cherish Goyal • Bosscoder School of Technology</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
