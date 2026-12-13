@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P12: Auto-Fit Projects Grid | Cherish Goyal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../../module-2/P6-portfolio-structure/index.html" class="brand-text">Cherish<span>.dev</span></a>
+      <span class="pill-badge" style="position: static;">Practical P12</span>
+    </div>
+  </header>
+
+  <main class="container" style="padding: var(--space-2xl) 0;">
+    <h1>Responsive Projects Grid (P12)</h1>
+    <p style="margin-top: var(--space-xs);">Powered by <code>repeat(auto-fit, minmax(280px, 1fr))</code> and <code>grid-column: span 2</code>.</p>
+
+    <div class="projects-layout-grid">
+      <article class="portfolio-card span-2">
+        <div class="card-media">
+          <span class="pill-badge">Featured (P11 &amp; P12)</span>
+          3-Column Newspaper Grid
+          <div class="card-hover-box">
+            <h4 style="color: white;">Bosscoder Student Gazette</h4>
+            <a href="../P11-newspaper-layout-grid/index.html" class="btn">View Demo</a>
+          </div>
+        </div>
+        <div class="card-content-area">
+          <h3>Newspaper Editorial Layout (P11)</h3>
+          <p style="margin-top: var(--space-xs); font-size: var(--font-sm);">Featured card spanning two tracks above 850px.</p>
+        </div>
+      </article>
+
+      <article class="portfolio-card">
+        <div class="card-media">
+          <span class="pill-badge">P5</span>
+          Semantic Bio
+          <div class="card-hover-box">
+            <h4 style="color: white;">Personal Bio</h4>
+            <a href="../../module-2/P5-semantic-bio-page/index.html" class="btn">View Bio</a>
+          </div>
+        </div>
+        <div class="card-content-area">
+          <h3>Semantic Biography Page</h3>
+          <p style="margin-top: var(--space-xs); font-size: var(--font-sm);">Built with landmark HTML5 elements and Grid.</p>
+        </div>
+      </article>
+
+      <article class="portfolio-card">
+        <div class="card-media">
+          <span class="pill-badge">P7</span>
+          Design Tokens
+          <div class="card-hover-box">
+            <h4 style="color: white;">Violet &amp; Rose Palette</h4>
+            <a href="../../module-2/P7-design-tokens/index.html" class="btn">View Tokens</a>
+          </div>
+        </div>
+        <div class="card-content-area">
+          <h3>CSS Design Tokens</h3>
+          <p style="margin-top: var(--space-xs); font-size: var(--font-sm);">Fluid typography and consistent spacing scales.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bar">
+        <p>&copy; 2026 Cherish Goyal • Bosscoder School of Technology</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
