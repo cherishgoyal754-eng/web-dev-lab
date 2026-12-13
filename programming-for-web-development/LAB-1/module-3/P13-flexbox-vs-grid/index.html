@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P13: Flexbox vs CSS Grid | Cherish Goyal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-topbar">
+    <div class="container topbar-inner">
+      <a href="../../module-2/P6-portfolio-structure/index.html" class="brand-link">Cherish<span>.dev</span> • Comparison</a>
+      <span class="badge-pill">P13</span>
+    </div>
+  </header>
+
+  <main class="container" style="padding: var(--space-2xl) 0;">
+    <h1>Choosing Between Flexbox &amp; CSS Grid</h1>
+    <p style="margin-top: var(--space-xs);">Architectural summary by Cherish Goyal (Bosscoder School of Technology).</p>
+
+    <div class="lab-grid">
+      <section class="lab-card" style="border-color: var(--primary);">
+        <h2 style="color: var(--primary);">Flexbox (1D)</h2>
+        <p style="margin: var(--space-xs) 0;">Content-first alignment along a single row or column axis.</p>
+        <ul style="padding-left: 20px; color: var(--text-muted); font-size: var(--font-sm);">
+          <li>Navigation bars and button groups</li>
+          <li>Hero text + side badge alignment</li>
+          <li>Flexible multi-column footer rows</li>
+        </ul>
+      </section>
+      <section class="lab-card" style="border-color: var(--accent);">
+        <h2 style="color: var(--accent);">CSS Grid (2D)</h2>
+        <p style="margin: var(--space-xs) 0;">Layout-first track alignment across rows and columns simultaneously.</p>
+        <ul style="padding-left: 20px; color: var(--text-muted); font-size: var(--font-sm);">
+          <li>Auto-fitting project card grids</li>
+          <li>3-column newspaper layout with template areas</li>
+          <li>Multi-column spans on large viewports</li>
+        </ul>
+      </section>
+    </div>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Characteristic</th>
+          <th>CSS Flexbox</th>
+          <th>CSS Grid</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Dimensions</td>
+          <td>One-Dimensional (row OR column)</td>
+          <td>Two-Dimensional (rows AND columns)</td>
+        </tr>
+        <tr>
+          <td>Design Concept</td>
+          <td>Content-first sizing</td>
+          <td>Layout-first track sizing</td>
+        </tr>
+        <tr>
+          <td>Best Application</td>
+          <td>Navbars, badges, form controls</td>
+          <td>Page scaffolds, editorial grids, card matrices</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <p>&copy; 2026 Cherish Goyal • Bosscoder School of Technology</p>
+    </div>
+  </footer>
+</body>
+</html>
