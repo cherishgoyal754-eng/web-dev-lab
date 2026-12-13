@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive web design and Google Lighthouse optimization worksheet by Cherish Goyal, B.Tech CSE at Bosscoder School of Technology.">
+  <title>Worksheet 14: Responsive Lighthouse | Cherish Goyal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="../README.md" class="brand">Cherish Goyal • Worksheet 14</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#pillars">Core Pillars</a></li>
+          <li><a href="#checklist">Audit Checklist</a></li>
+          <li><a href="../LAB-1/README.md">LAB-1 Index</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero">
+      <p class="eyebrow">Worksheet 14 • Responsive Design &amp; Audit</p>
+      <h1>Mobile-First Web Engineering for Google Lighthouse</h1>
+      <p class="lead">
+        Built with semantic HTML5 landmarks, fluid CSS Grid and Flexbox layouts, accessible color contrast, and zero render-blocking external assets.
+      </p>
+      <div class="actions">
+        <a href="#pillars" class="btn btn-primary">Review Audit Pillars</a>
+        <a href="#checklist" class="btn btn-secondary">View Optimization Checklist</a>
+      </div>
+    </section>
+
+    <section class="section" id="pillars">
+      <h2>Four Lighthouse Audit Categories</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Performance</h3>
+          <p>Uses native system typography and minimal stylesheet payloads so First Contentful Paint stays fast across mobile devices.</p>
+          <span class="score-pill">Fast First Paint</span>
+        </article>
+        <article class="card">
+          <h3>Accessibility</h3>
+          <p>Includes a keyboard skip link, logical heading order, visible focus outlines, and text contrast above 4.5:1.</p>
+          <span class="score-pill">WCAG AA Contrast</span>
+        </article>
+        <article class="card">
+          <h3>Best Practices</h3>
+          <p>Valid HTML5 document structure, UTF-8 encoding, and clean responsive CSS without deprecated APIs.</p>
+          <span class="score-pill">Clean Standards</span>
+        </article>
+        <article class="card">
+          <h3>SEO</h3>
+          <p>Explicit meta description, responsive viewport tag, single H1, and descriptive navigation links.</p>
+          <span class="score-pill">Crawl-Ready</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="checklist">
+      <h2>Responsive Verification Checklist</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Mobile Viewport</h3>
+          <p>Fluid <code>width: min(92%, 1080px)</code> container prevents horizontal overflow on 320px viewports.</p>
+        </article>
+        <article class="card">
+          <h3>Adaptive Grid</h3>
+          <p><code>repeat(auto-fit, minmax(230px, 1fr))</code> reflows cards smoothly from single-column mobile to multi-column desktop.</p>
+        </article>
+        <article class="card">
+          <h3>Reduced Motion</h3>
+          <p>Honors <code>prefers-reduced-motion: reduce</code> for users sensitive to transitions.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Cherish Goyal • Bosscoder School of Technology</p>
+    </div>
+  </footer>
+</body>
+</html>
